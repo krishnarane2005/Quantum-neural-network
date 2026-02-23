@@ -1,0 +1,86 @@
+path,label,category,source
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c106
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c83
+d:\QNN\QNN\normal & accident\data\train\Accident,1,Accident,accident_train_c7
+d:\QNN\QNN\abnormal (3)\abnormal\01_Accident_018.mp4,1,Accident,abnormal
+d:\QNN\QNN\normal & accident\data\train\Accident,1,Accident,accident_train_c22
+d:\QNN\QNN\abnormal (3)\abnormal\07_RoadSpills_025.mp4,1,Road Spills,abnormal
+d:\QNN\QNN\normal & accident\data\train\Non Accident,0,Normal,normal_accident_train_c13
+d:\QNN\QNN\normal (2)\test\images,0,Normal,normal2_test_c9
+d:\QNN\QNN\normal & accident\data\train\Non Accident,0,Normal,normal_accident_train_c7
+d:\QNN\QNN\abnormal (3)\abnormal\02_IllegalTurn_011.mp4,1,Illegal Turn,abnormal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c4
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c12
+d:\QNN\QNN\normal & accident\data\train\Accident,1,Accident,accident_train_c3
+d:\QNN\QNN\normal\normal\Normal_014.mp4,0,Normal,normal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c93
+d:\QNN\QNN\abnormal (3)\abnormal\05_else_007.mp4,1,Other Anomaly,abnormal
+d:\QNN\QNN\extra abnormal video\extra abnormal video\01_Accident_069.mp4,1,Accident,extra_abnormal
+d:\QNN\QNN\normal & accident\data\train\Non Accident,0,Normal,normal_accident_train_c18
+d:\QNN\QNN\normal\normal\Normal_018.mp4,0,Normal,normal
+d:\QNN\QNN\normal & accident\data\train\Accident,1,Accident,accident_train_c10
+d:\QNN\QNN\extra abnormal video\extra abnormal video\05_else_033.mp4,1,Other Anomaly,extra_abnormal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c62
+d:\QNN\QNN\normal (2)\test\images,0,Normal,normal2_test_c22
+d:\QNN\QNN\extra abnormal video\extra abnormal video\01_Accident_092.mp4,1,Accident,extra_abnormal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c38
+d:\QNN\QNN\normal (2)\test\images,0,Normal,normal2_test_c17
+d:\QNN\QNN\extra abnormal video\extra abnormal video\01_Accident_014.mp4,1,Accident,extra_abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\01_Accident_020.mp4,1,Accident,abnormal
+d:\QNN\QNN\normal (2)\valid\images,0,Normal,normal2_valid_c12
+d:\QNN\QNN\normal (2)\valid\images,0,Normal,normal2_valid_c1
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c20
+d:\QNN\QNN\normal (2)\test\images,0,Normal,normal2_test_c1
+d:\QNN\QNN\normal (2)\test\images,0,Normal,normal2_test_c11
+d:\QNN\QNN\abnormal (3)\abnormal\05_else_047.mp4,1,Other Anomaly,abnormal
+d:\QNN\QNN\normal & accident\data\val\Non Accident,0,Normal,normal_accident_val_c1
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c119
+d:\QNN\QNN\abnormal (3)\abnormal\01_Accident_032.mp4,1,Accident,abnormal
+d:\QNN\QNN\normal\normal\Normal_035.mp4,0,Normal,normal
+d:\QNN\QNN\abnormal (3)\abnormal\07_RoadSpills_009.mp4,1,Road Spills,abnormal
+d:\QNN\QNN\normal & accident\data\train\Non Accident,0,Normal,normal_accident_train_c17
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c3
+d:\QNN\QNN\extra abnormal video\extra abnormal video\01_Accident_090.mp4,1,Accident,extra_abnormal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c34
+d:\QNN\QNN\abnormal (3)\abnormal\01_Accident_031.mp4,1,Accident,abnormal
+d:\QNN\QNN\normal & accident\data\train\Non Accident,0,Normal,normal_accident_train_c22
+d:\QNN\QNN\extra abnormal video\extra abnormal video\04_Retrograde_004.mp4,1,Retrograde,extra_abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\07_RoadSpills_027.mp4,1,Road Spills,abnormal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c39
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c77
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c81
+d:\QNN\QNN\extra abnormal video\extra abnormal video\05_else_031.mp4,1,Other Anomaly,extra_abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\07_RoadSpills_002.mp4,1,Road Spills,abnormal
+d:\QNN\QNN\normal (2)\valid\images,0,Normal,normal2_valid_c29
+d:\QNN\QNN\abnormal (3)\abnormal\07_RoadSpills_011.mp4,1,Road Spills,abnormal
+d:\QNN\QNN\normal (2)\valid\images,0,Normal,normal2_valid_c15
+d:\QNN\QNN\abnormal (3)\abnormal\06_PedestrianOnRoad_025.mp4,1,Pedestrian on Road,abnormal
+d:\QNN\QNN\extra abnormal video\extra abnormal video\05_else_025.mp4,1,Other Anomaly,extra_abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\01_Accident_065.mp4,1,Accident,abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\01_Accident_052.mp4,1,Accident,abnormal
+d:\QNN\QNN\normal\normal\Normal_022.mp4,0,Normal,normal
+d:\QNN\QNN\abnormal (3)\abnormal\07_RoadSpills_020.mp4,1,Road Spills,abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\01_Accident_039.mp4,1,Accident,abnormal
+d:\QNN\QNN\extra abnormal video\extra abnormal video\01_Accident_100.mp4,1,Accident,extra_abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\07_RoadSpills_012.mp4,1,Road Spills,abnormal
+d:\QNN\QNN\extra abnormal video\extra abnormal video\01_Accident_103.mp4,1,Accident,extra_abnormal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c31
+d:\QNN\QNN\normal (2)\valid\images,0,Normal,normal2_valid_c17
+d:\QNN\QNN\normal & accident\data\train\Non Accident,0,Normal,normal_accident_train_c11
+d:\QNN\QNN\abnormal (3)\abnormal\01_Accident_063.mp4,1,Accident,abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\05_else_011.mp4,1,Other Anomaly,abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\01_Accident_053.mp4,1,Accident,abnormal
+d:\QNN\QNN\extra abnormal video\extra abnormal video\01_Accident_072.mp4,1,Accident,extra_abnormal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c92
+d:\QNN\QNN\abnormal (3)\abnormal\01_Accident_046.mp4,1,Accident,abnormal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c103
+d:\QNN\QNN\extra abnormal video\extra abnormal video\01_Accident_011.mp4,1,Accident,extra_abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\07_RoadSpills_006.mp4,1,Road Spills,abnormal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c63
+d:\QNN\QNN\abnormal (3)\abnormal\06_PedestrianOnRoad_015.mp4,1,Pedestrian on Road,abnormal
+d:\QNN\QNN\normal\normal\Normal_021.mp4,0,Normal,normal
+d:\QNN\QNN\normal (2)\valid\images,0,Normal,normal2_valid_c27
+d:\QNN\QNN\abnormal (3)\abnormal\02_IllegalTurn_001.mp4,1,Illegal Turn,abnormal
+d:\QNN\QNN\abnormal (3)\abnormal\04_Retrograde_006.mp4,1,Retrograde,abnormal
+d:\QNN\QNN\normal (2)\train\images,0,Normal,normal2_train_c146
+d:\QNN\QNN\abnormal (3)\abnormal\05_else_016.mp4,1,Other Anomaly,abnormal

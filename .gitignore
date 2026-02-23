@@ -9,25 +9,13 @@ __pycache__/
 venv/
 env/
 *.egg-info/
-dist/
-build/
-*.whl
 
 # ──────────────────────────────────────────────
-# Environment & Secrets
+# Environment & Secrets (contains AWS keys)
 # ──────────────────────────────────────────────
 .env
 .env.local
 .env.production
-
-# ──────────────────────────────────────────────
-# Model weights & large binary files
-# ──────────────────────────────────────────────
-*.pth
-*.pt
-*.pkl
-*.h5
-*.onnx
 
 # ──────────────────────────────────────────────
 # Dataset directories (too large for git)
@@ -39,29 +27,7 @@ normal (2)/
 normal & accident/
 
 # ──────────────────────────────────────────────
-# Extracted features & data splits
-# ──────────────────────────────────────────────
-*.npz
-train_split.csv
-val_split.csv
-test_split.csv
-
-# ──────────────────────────────────────────────
-# Test videos
-# ──────────────────────────────────────────────
-*.mp4
-*.avi
-*.mov
-*.mkv
-
-# ──────────────────────────────────────────────
-# Notebook checkpoints & outputs
-# ──────────────────────────────────────────────
-.ipynb_checkpoints/
-*.ipynb
-
-# ──────────────────────────────────────────────
-# Node.js (frontend)
+# Node.js
 # ──────────────────────────────────────────────
 node_modules/
 package-lock.json
@@ -83,7 +49,12 @@ Thumbs.db
 Desktop.ini
 
 # ──────────────────────────────────────────────
-# Logs & temp files
+# Jupyter checkpoints
+# ──────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ──────────────────────────────────────────────
+# Temp files
 # ──────────────────────────────────────────────
 *.log
 *.tmp
